@@ -37,4 +37,6 @@ ul.tips li.pending{background:var(--warn-soft);color:var(--warn);border-radius:6
 <div class="foot">
 <div>House guide / 施設ガイド：<a href="https://new.express.adobe.com/webpage/eLM7w4X6xFZNE">open / 開く</a></div>
 <div>Questions? Please message us in the app you booked with (Airbnb, Booking.com, etc.).<br>分からない時は、予約したアプリのメッセージでお知らせください。</div>
-<div class="lang">中文・한국어：Use your browser's translate. / 请使用浏览器的翻译功能。 / 브라우저 번역 기능을 이용해 주세요.</div></div></div></body></html>
+<div class="lang">中文・한국어：Use your browser's translate. / 请使用浏览器的翻译功能。 / 브라우저 번역 기능을 이용해 주세요.</div></div></div>
+<script>/* 写真が読み込まれた後に、#の見出しへ飛び直す（家電のシールのQRが kitchen.html#rice などに飛ぶため） */
+window.addEventListener("load",function(){if(location.hash){var t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView();}});</script></body></html>
